@@ -1,0 +1,9 @@
+{
+  "name": "kp-artist-website",
+  "private": true,
+  "description": "KP artist website source code",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build"
+  }
+}
